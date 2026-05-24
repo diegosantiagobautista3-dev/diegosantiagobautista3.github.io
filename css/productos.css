@@ -1,0 +1,635 @@
+/* ==================================================
+ANIMACIONES MODERNAS GORRAS
+================================================== */
+
+/* ENTRADA GENERAL */
+
+main{
+
+    animation:fadePage 1s ease;
+
+}
+
+/* HEADER */
+
+header{
+
+    animation:slideDown 1s ease;
+
+}
+
+/* MENU */
+
+.menu-categorias{
+
+    animation:fadeDown 1s ease;
+
+}
+
+/* BUSCADOR */
+.hero-navbar{
+
+    width:100%;
+
+    padding:18px 5%;
+
+    display:grid;
+
+    grid-template-columns:
+    1fr auto 1fr;
+
+    align-items:center;
+
+    gap:40px;
+
+    background:
+    rgba(0,0,0,.45);
+
+    backdrop-filter:blur(14px);
+
+    border-bottom:
+    1px solid rgba(255,255,255,.08);
+
+}
+
+/* LOGO */
+
+.nav-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.nav-logo img{
+
+    width:75px;
+
+    border-radius:50%;
+
+}
+
+.logo-texto{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:3px;
+
+}
+
+.logo-texto h2{
+
+    margin:0;
+
+    font-size:2.4rem;
+
+    font-weight:900;
+
+}
+
+.logo-texto span{
+
+    color:#00bfff;
+
+}
+
+.logo-texto h4{
+
+    margin:0;
+
+    color:white;
+
+    font-size:1rem;
+
+}
+
+.volver-inicio{
+
+    color:#cbd5e1;
+
+    text-decoration:none;
+
+    font-size:.92rem;
+
+}
+
+/* BUSCADOR */
+
+.buscador-box{
+
+    width:420px;
+
+}
+
+#buscadorProductos{
+
+    width:100%;
+
+    padding:15px 22px;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:
+    rgba(255,255,255,.05);
+
+    backdrop-filter:blur(12px);
+
+    color:white;
+
+    outline:none;
+
+    transition:.35s ease;
+
+}
+
+#buscadorProductos:focus{
+
+    border-color:
+    rgba(0,191,255,.35);
+
+    box-shadow:
+    0 0 0 4px rgba(0,191,255,.12);
+
+}
+
+/* LINKS */
+
+.nav-links{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:30px;
+
+}
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    position:relative;
+
+}
+
+.nav-links a::after{
+
+    content:'';
+
+    position:absolute;
+
+    bottom:-6px;
+
+    left:0;
+
+    width:0%;
+
+    height:2px;
+
+    background:#00bfff;
+
+    transition:.35s ease;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+/* CARDS PRODUCTOS */
+
+.producto-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:
+    transform .45s ease,
+    box-shadow .45s ease,
+    border-color .45s ease;
+
+    animation:cardReveal .8s ease forwards;
+
+    opacity:0;
+
+    border:1px solid rgba(255,255,255,.06);
+
+    backdrop-filter:blur(10px);
+
+}
+
+/* DELAY AUTOMÁTICO */
+
+.producto-card:nth-child(1){ animation-delay:.1s; }
+.producto-card:nth-child(2){ animation-delay:.2s; }
+.producto-card:nth-child(3){ animation-delay:.3s; }
+.producto-card:nth-child(4){ animation-delay:.4s; }
+.producto-card:nth-child(5){ animation-delay:.5s; }
+.producto-card:nth-child(6){ animation-delay:.6s; }
+.producto-card:nth-child(7){ animation-delay:.7s; }
+.producto-card:nth-child(8){ animation-delay:.8s; }
+
+/* HOVER PREMIUM */
+
+.producto-card:hover{
+
+    transform:
+    translateY(-12px)
+    scale(1.03);
+
+    box-shadow:
+    0 20px 45px rgba(0,191,255,.18);
+
+    border-color:
+    rgba(0,191,255,.22);
+
+}
+
+/* EFECTO BRILLO */
+
+.producto-card::before{
+
+    content:'';
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.08),
+        transparent
+    );
+
+    transition:.9s;
+
+}
+
+.producto-card:hover::before{
+
+    left:120%;
+
+}
+
+/* IMÁGENES */
+
+.producto-card img{
+
+    transition:
+    transform .45s ease,
+    filter .45s ease;
+
+    animation:imageFloat 5s ease-in-out infinite;
+
+}
+
+.producto-card:hover img{
+
+    transform:scale(1.07);
+
+    filter:brightness(1.08);
+
+}
+
+/* TITULOS */
+
+.producto-card h3{
+
+    transition:.35s ease;
+
+}
+
+.producto-card:hover h3{
+
+    color:#00bfff;
+
+}
+
+/* PRECIOS */
+
+.producto-card p{
+
+    animation:pulsePrice 2.5s infinite;
+
+}
+
+/* SELECTS */
+
+.cantidad-selector{
+
+    transition:.35s ease;
+
+}
+
+.cantidad-selector:focus{
+
+    transform:scale(1.04);
+
+    box-shadow:
+    0 0 0 3px rgba(0,191,255,.18);
+
+}
+
+/* BOTONES */
+
+.agregar-carrito{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.agregar-carrito::before{
+
+    content:'';
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:120%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.2),
+        transparent
+    );
+
+    transition:.8s;
+
+}
+
+.agregar-carrito:hover::before{
+
+    left:120%;
+
+}
+
+/* CARRITO */
+
+.carrito-compras{
+
+    animation:fadeLeft 1s ease;
+
+}
+
+/* BOTON FINALIZAR */
+
+.btn-finalizar{
+
+    animation:checkoutGlow 2s infinite alternate;
+
+}
+
+/* WHATSAPP */
+
+.whatsapp-float{
+
+    animation:floatWhatsapp 2.5s infinite;
+
+}
+
+/* FONDO */
+
+.bg-circle{
+
+    animation:
+    floatCircle 12s ease-in-out infinite;
+
+}
+
+/* KEYFRAMES */
+
+@keyframes fadePage{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes slideDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes cardReveal{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(50px)
+        scale(.92);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+
+    }
+
+}
+
+@keyframes imageFloat{
+
+    0%,100%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+@keyframes pulsePrice{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.06);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes checkoutGlow{
+
+    from{
+
+        box-shadow:
+        0 0 10px rgba(0,191,255,.18);
+
+    }
+
+    to{
+
+        box-shadow:
+        0 0 25px rgba(0,191,255,.35);
+
+    }
+
+}
+
+@keyframes floatWhatsapp{
+
+    0%,100%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+@keyframes floatCircle{
+
+    0%,100%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-35px);
+
+    }
+
+}

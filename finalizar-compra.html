@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Finalizar Compra
+</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+body{
+
+background:#0b1020;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+margin:0;
+padding:20px;
+
+}
+
+.form-box{
+
+background:#111827;
+padding:40px;
+border-radius:20px;
+width:450px;
+color:white;
+box-shadow:0 0 20px rgba(0,170,255,.2);
+
+}
+
+h1{
+
+text-align:center;
+margin-bottom:30px;
+color:#00aaff;
+
+}
+
+input,
+textarea,
+select{
+
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border:none;
+border-radius:10px;
+font-size:16px;
+box-sizing:border-box;
+
+}
+
+button{
+
+width:100%;
+padding:15px;
+border:none;
+border-radius:10px;
+background:#00aaff;
+color:white;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#0088cc;
+
+}
+
+#colonia-box{
+
+display:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h1>
+
+FINALIZAR PEDIDO
+
+</h1>
+
+<form id="formularioPedido">
+
+<input
+type="text"
+id="nombre"
+placeholder="Nombre completo"
+required>
+
+<input
+type="tel"
+id="telefono"
+placeholder="Teléfono"
+maxlength="10"
+required>
+
+<input
+type="email"
+id="correo"
+placeholder="Correo electrónico"
+required>
+
+<!-- ENTREGA -->
+
+<select id="entrega" required>
+
+<option value="">
+Selecciona tipo de entrega
+</option>
+
+<option value="Entrega a domicilio">
+Entrega a domicilio
+</option>
+
+<option value="Punto medio">
+Punto medio
+</option>
+
+<option value="Entrega en sucursal">
+Entrega en sucursal
+</option>
+
+</select>
+
+<!-- COLONIAS -->
+
+<div id="colonia-box" style="display:none;">
+
+<select id="colonia">
+
+<option value="">
+Selecciona tu colonia
+</option>
+
+<option value="La Nopalera">
+La Nopalera
+</option>
+
+<option value="Selene">
+Selene
+</option>
+
+<option value="Miguel Hidalgo">
+Miguel Hidalgo
+</option>
+
+<option value="Las Arboledas">
+Las Arboledas
+</option>
+
+<option value="El Triángulo">
+El Triángulo
+</option>
+
+<option value="Ampliación Selene">
+Ampliación Selene
+</option>
+
+<option value="San Miguel Zapotitla">
+San Miguel Zapotitla
+</option>
+
+<option value="Santa Ana Poniente">
+Santa Ana Poniente
+</option>
+
+</select>
+
+</div>
+
+<textarea
+id="direccion"
+placeholder="Dirección">
+</textarea>
+
+<select id="pago">
+
+<option value="Efectivo">
+Efectivo
+</option>
+
+<option value="Transferencia">
+Transferencia
+</option>
+
+<option value="Tarjeta">
+Tarjeta
+</option>
+
+</select>
+
+<textarea
+id="notas"
+placeholder="Notas adicionales">
+</textarea>
+
+<button type="submit">
+
+FINALIZAR PEDIDO
+
+</button>
+
+</form>
+
+</div>
+
+<script>
+
+// =========================================
+// CARRITO
+// =========================================
+
+const carrito = JSON.parse(
+localStorage.getItem('carrito')
+) || [];
+
+// =========================================
+// ELEMENTOS
+// =========================================
+
+const entregaSelect =
+document.getElementById('entrega');
+
+const coloniaBox =
+document.getElementById('colonia-box');
+
+const formulario =
+document.getElementById(
+'formularioPedido'
+);
+
+// =========================================
+// MOSTRAR COLONIAS
+// =========================================
+
+entregaSelect.addEventListener(
+'change',
+function(){
+
+if(
+this.value ===
+'Entrega a domicilio'
+){
+
+coloniaBox.style.display =
+'block';
+
+}else{
+
+coloniaBox.style.display =
+'none';
+
+}
+
+}
+);
+
+// =========================================
+// ENVIAR FORMULARIO
+// =========================================
+
+formulario.addEventListener(
+'submit',
+function(e){
+
+e.preventDefault();
+
+// =====================================
+// DATOS
+// =====================================
+
+const nombre =
+document.getElementById('nombre').value;
+
+const telefono =
+document.getElementById('telefono').value;
+
+const correo =
+document.getElementById('correo').value;
+
+const entrega =
+document.getElementById('entrega').value;
+
+const colonia =
+document.getElementById('colonia').value;
+
+const direccion =
+document.getElementById('direccion').value;
+
+const pago =
+document.getElementById('pago').value;
+
+const notas =
+document.getElementById('notas').value;
+
+// =====================================
+// PRODUCTOS
+// =====================================
+
+let productosTexto = '';
+
+let total = 0;
+
+carrito.forEach(producto => {
+
+const subtotal =
+producto.precio * producto.cantidad;
+
+total += subtotal;
+
+productosTexto +=
+
+`📦 Producto: ${producto.nombre}
+
+Cantidad: ${producto.cantidad}
+
+Precio: $${producto.precio}
+
+Subtotal: $${subtotal.toFixed(2)}
+
+----------------------------
+
+`;
+
+});
+
+// =====================================
+// MENSAJE
+// =====================================
+
+const mensaje =
+
+`🛒 PEDIDO LEO STORE
+
+👤 Nombre:
+${nombre}
+
+📞 Teléfono:
+${telefono}
+
+📧 Correo:
+${correo}
+
+🚚 Tipo de entrega:
+${entrega}
+
+📍 Colonia:
+${colonia}
+
+🏠 Dirección:
+${direccion}
+
+💳 Método de pago:
+${pago}
+
+📝 Notas:
+${notas}
+
+============================
+
+${productosTexto}
+
+💰 TOTAL DEL PEDIDO:
+$${total.toFixed(2)}
+
+`;
+
+// =====================================
+// ABRIR GMAIL
+// =====================================
+
+const gmailURL =
+
+`https://mail.google.com/mail/?view=cm&fs=1&to=leostorebarbercaps@gmail.com&su=Nuevo Pedido LeoStore&body=${encodeURIComponent(mensaje)}`;
+
+window.open(
+gmailURL,
+'_blank'
+);
+
+// =====================================
+// LIMPIAR CARRITO
+// =====================================
+
+localStorage.removeItem(
+'carrito'
+);
+
+alert(
+'Pedido preparado correctamente'
+);
+
+}
+);
+
+</script>
+
+</body>
+</html>

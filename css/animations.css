@@ -1,0 +1,21 @@
+
+/* =====================================
+ANIMATIONS EXTRA
+===================================== */
+
+.producto-card,
+.btn,
+button,
+img,
+.whatsapp-float{
+    transition:0.3s ease;
+}
+
+.producto-card:hover{
+    transform:translateY(-5px);
+}
+
+.btn:hover,
+button:hover{
+    transform:scale(1.03);
+}

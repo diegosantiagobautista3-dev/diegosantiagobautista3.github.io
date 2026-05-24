@@ -1,0 +1,344 @@
+/* ==================================================
+ANIMACIONES PREMIUM BARBERCAPS
+================================================== */
+
+/* HEADER */
+
+.header-principal{
+
+    animation:fadeDown 1s ease;
+
+}
+
+/* HERO SECTIONS */
+
+.agendar-cita,
+.ropa-accesorios,
+.contacto-box{
+
+    animation:fadeUp 1s ease;
+
+}
+
+/* PRODUCTOS */
+
+.seccion-producto{
+
+    animation:cardAppear .8s ease forwards;
+
+    opacity:0;
+
+}
+
+.seccion-producto:nth-child(1){
+
+    animation-delay:.2s;
+
+}
+
+.seccion-producto:nth-child(2){
+
+    animation-delay:.5s;
+
+}
+
+/* HOVER PRODUCTOS */
+
+.seccion-producto:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.01);
+
+}
+
+/* TITULOS */
+
+h1,h2{
+
+    animation:titleGlow 3s ease-in-out infinite alternate;
+
+}
+
+/* LOGO */
+
+.logo-icono{
+
+    animation:logoFloat 4s ease-in-out infinite;
+
+}
+
+/* BOTONES */
+
+.btn,
+.btn-contacto{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn::before,
+.btn-contacto::before{
+
+    content:'';
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:120%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.25),
+        transparent
+    );
+
+    transition:.7s;
+
+}
+
+.btn:hover::before,
+.btn-contacto:hover::before{
+
+    left:120%;
+
+}
+
+/* INPUTS */
+
+input,
+select,
+textarea{
+
+    transition:.35s ease;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    transform:scale(1.01);
+
+    box-shadow:
+    0 0 0 4px rgba(0,191,255,.18);
+
+}
+
+/* CARRUSEL */
+
+.producto-carousel img{
+
+    animation:imageFloat 5s ease-in-out infinite;
+
+}
+
+.producto-carousel img:hover{
+
+    transform:
+    scale(1.05)
+    rotate(1deg);
+
+}
+
+/* INFO PRODUCTO */
+
+.info-producto-global{
+
+    transition:.35s ease;
+
+}
+
+.info-producto-global:hover{
+
+    transform:translateY(-5px);
+
+    background:rgba(255,255,255,.06);
+
+}
+
+/* WHATSAPP */
+
+.whatsapp-float{
+
+    animation:whatsappPulse 2s infinite;
+
+}
+
+/* CONTACTO */
+
+.contacto-box{
+
+    animation:fadeUp 1s ease;
+
+}
+
+/* ICONOS */
+
+.icono{
+
+    transition:.35s ease;
+
+}
+
+.icono:hover{
+
+    transform:
+    translateY(-5px)
+    scale(1.1);
+
+}
+
+/* ADDRESS */
+
+address{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+/* KEYFRAMES */
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes cardAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(50px)
+        scale(.95);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+
+    }
+
+}
+
+@keyframes titleGlow{
+
+    from{
+
+        text-shadow:
+        0 0 10px rgba(0,191,255,.15);
+
+    }
+
+    to{
+
+        text-shadow:
+        0 0 22px rgba(0,191,255,.35);
+
+    }
+
+}
+
+@keyframes logoFloat{
+
+    0%,100%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+@keyframes imageFloat{
+
+    0%,100%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+@keyframes whatsappPulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}

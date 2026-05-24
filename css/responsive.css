@@ -1,0 +1,273 @@
+
+/* =====================================
+RESPONSIVE GENERAL
+===================================== */
+
+@media(max-width:768px){
+
+    /* BODY */
+
+    body{
+        overflow-x:hidden;
+    }
+
+    /* NAVBAR PRINCIPAL */
+
+    .hero-navbar{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        justify-content:center;
+
+        gap:20px;
+
+        padding:20px;
+
+        text-align:center;
+
+    }
+
+    /* LOGO */
+
+    .nav-logo{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        justify-content:center;
+
+        gap:15px;
+
+        text-align:center;
+
+    }
+
+    .nav-logo img{
+
+        width:90px;
+
+        height:90px;
+
+        object-fit:cover;
+
+    }
+
+    /* TITULOS */
+
+    .logo-texto h2{
+
+        font-size:2rem;
+
+        line-height:1.2;
+
+    }
+
+    .logo-texto h4{
+
+        font-size:1rem;
+
+        margin-top:5px;
+
+    }
+
+    /* BOTON VOLVER */
+
+    .volver-inicio{
+
+        display:inline-block;
+
+        margin-top:10px;
+
+        font-size:14px;
+
+        padding:10px 15px;
+
+    }
+
+    /* LINKS NAV */
+
+    .nav-links{
+
+        width:100%;
+
+        display:flex;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:10px;
+
+    }
+
+    .nav-links a{
+
+        width:45%;
+
+        text-align:center;
+
+        padding:12px;
+
+        font-size:15px;
+
+    }
+
+    /* BUSCADOR */
+
+    .buscador-box{
+
+        width:100%;
+
+        margin-top:10px;
+
+    }
+
+    .buscador-box input{
+
+        width:100%;
+
+        font-size:16px;
+
+    }
+
+    /* PRODUCTOS */
+
+    main{
+
+        padding:15px !important;
+
+        gap:15px !important;
+
+    }
+
+    .producto-card{
+
+        width:100% !important;
+
+        max-width:350px;
+
+    }
+
+    .producto-card img{
+
+        height:280px !important;
+
+    }
+
+    /* CARRITO */
+
+    .carrito-compras{
+
+        width:100% !important;
+
+        margin-top:20px;
+
+    }
+
+    /* FORMULARIOS */
+
+    form{
+
+        width:100%;
+
+    }
+
+    input,
+    textarea,
+    select,
+    button{
+
+        font-size:16px;
+
+    }
+
+    /* TITULOS */
+
+    h1{
+
+        font-size:2rem;
+
+    }
+
+    h2{
+
+        font-size:1.5rem;
+
+    }
+
+    h3{
+
+        font-size:1.2rem;
+
+    }
+
+    /* CHECKOUT */
+
+    .checkout-grid{
+
+        grid-template-columns:1fr !important;
+
+    }
+
+    /* ADMIN */
+
+    .productos-grid{
+
+        grid-template-columns:1fr !important;
+
+    }
+
+}
+
+/* =====================================
+CELULARES PEQUEÑOS
+===================================== */
+
+@media(max-width:480px){
+
+    .hero-navbar{
+
+        padding:15px;
+
+    }
+
+    .logo-texto h2{
+
+        font-size:1.5rem;
+
+    }
+
+    .logo-texto h4{
+
+        font-size:0.9rem;
+
+    }
+
+    .nav-links a{
+
+        width:100%;
+
+    }
+
+    .producto-card{
+
+        padding:12px !important;
+
+    }
+
+    .producto-card img{
+
+        height:240px !important;
+
+    }
+
+    .checkout-card{
+
+        padding:15px !important;
+
+    }
+
+}

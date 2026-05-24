@@ -1,0 +1,12 @@
+{
+  "name": "barbercaps",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "live-server --port=8080 --open=index.html",
+    "dev": "live-server --port=8080 --host=localhost --open=index.html",
+    "build": "echo '✅ Proyecto listo para producción'"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

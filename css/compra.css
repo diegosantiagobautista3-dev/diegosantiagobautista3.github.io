@@ -1,0 +1,506 @@
+/* ==================================================
+FINALIZAR COMPRA PREMIUM
+================================================== */
+
+.checkout-page{
+
+    min-height:100vh;
+
+    padding:140px 20px 80px;
+
+}
+
+.checkout-container{
+
+    width:100%;
+
+    max-width:1300px;
+
+    margin:auto;
+
+}
+
+/* TITULO */
+
+.checkout-title{
+
+    text-align:center;
+
+    font-size:4rem;
+
+    font-weight:900;
+
+    margin-bottom:50px;
+
+    background:linear-gradient(
+        90deg,
+        #00bfff,
+        #ffffff
+    );
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+/* GRID */
+
+.checkout-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:35px;
+
+}
+
+/* CARDS */
+
+.checkout-card{
+
+    background:rgba(10,20,45,.72);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:30px;
+
+    padding:35px;
+
+    backdrop-filter:blur(16px);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.28);
+
+}
+
+.checkout-card h2{
+
+    margin-bottom:25px;
+
+    font-size:2rem;
+
+}
+
+/* PRODUCTOS */
+
+.checkout-product{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.06);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    margin-bottom:18px;
+
+}
+
+.checkout-product h3{
+
+    margin-bottom:10px;
+
+}
+
+/* TOTAL */
+
+.checkout-total{
+
+    margin-top:30px;
+
+    font-size:2rem;
+
+    font-weight:800;
+
+    color:#00bfff;
+
+    text-align:right;
+
+}
+
+/* FORM */
+
+.checkout-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.checkout-field{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.checkout-field label{
+
+    font-weight:700;
+
+    color:#d1d5db;
+
+}
+
+.checkout-field input,
+.checkout-field textarea,
+.checkout-field select{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.92);
+
+    color:#020817;
+
+    font-size:1rem;
+
+}
+
+.checkout-field textarea{
+
+    resize:none;
+
+    min-height:120px;
+
+}
+
+/* MENSAJE */
+
+.mensaje-zona{
+
+    margin-top:10px;
+
+    color:#00ffaa;
+
+    font-weight:700;
+
+    display:none;
+
+}
+
+/* BOTON */
+
+.btn-checkout{
+
+    margin-top:20px;
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        90deg,
+        #0077ff,
+        #00cfff
+    );
+
+    color:white;
+
+    font-size:1.1rem;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+    box-shadow:0 10px 35px rgba(0,191,255,.22);
+
+}
+
+.btn-checkout:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 18px 45px rgba(0,191,255,.35);
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+
+    .checkout-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .checkout-title{
+
+        font-size:2.7rem;
+
+    }
+
+}
+
+/* ==================================================
+ANIMACIONES PREMIUM CHECKOUT
+================================================== */
+
+/* ENTRADA GENERAL */
+
+.checkout-container{
+
+    animation:fadePage 1s ease;
+
+}
+
+/* TITULO */
+
+.checkout-title{
+
+    animation:titleGlow 4s ease-in-out infinite alternate;
+
+}
+
+/* CARDS */
+
+.checkout-card{
+
+    animation:fadeUp .8s ease forwards;
+
+    opacity:0;
+
+}
+
+.checkout-card:nth-child(1){
+
+    animation-delay:.2s;
+
+}
+
+.checkout-card:nth-child(2){
+
+    animation-delay:.5s;
+
+}
+
+/* HOVER CARD */
+
+.checkout-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(0,191,255,.25);
+
+    box-shadow:0 20px 45px rgba(0,191,255,.12);
+
+}
+
+/* INPUTS */
+
+.checkout-field input,
+.checkout-field textarea,
+.checkout-field select{
+
+    transition:.35s ease;
+
+}
+
+.checkout-field input:focus,
+.checkout-field textarea:focus,
+.checkout-field select:focus{
+
+    outline:none;
+
+    transform:scale(1.01);
+
+    box-shadow:0 0 0 3px rgba(0,191,255,.18);
+
+}
+
+/* BOTON */
+
+.btn-checkout{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn-checkout::before{
+
+    content:'';
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:120%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.25),
+        transparent
+    );
+
+    transition:.7s;
+
+}
+
+.btn-checkout:hover::before{
+
+    left:120%;
+
+}
+
+/* PRODUCTOS */
+
+.checkout-product{
+
+    transition:.35s ease;
+
+}
+
+.checkout-product:hover{
+
+    transform:translateX(8px);
+
+    border-color:rgba(0,191,255,.18);
+
+}
+
+/* TOTAL */
+
+.checkout-total{
+
+    animation:pulseTotal 2s infinite;
+
+}
+
+/* MENSAJE ZONA */
+
+.mensaje-zona{
+
+    animation:fadeMessage .5s ease;
+
+}
+
+/* KEYFRAMES */
+
+@keyframes fadePage{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes titleGlow{
+
+    from{
+
+        filter:drop-shadow(
+            0 0 10px rgba(0,191,255,.25)
+        );
+
+    }
+
+    to{
+
+        filter:drop-shadow(
+            0 0 22px rgba(0,191,255,.45)
+        );
+
+    }
+
+}
+
+@keyframes pulseTotal{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.03);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes fadeMessage{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-10px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

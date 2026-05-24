@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <head>
+
+
+
+<title>LeoStore - Barbería & Tienda Urbana</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/inicio.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+</head>
+<body>
+  <!-- AGREGAR ESTO DESPUÉS DE <body> EN TODOS LOS HTML -->
+<div class="bg-animation">
+  <div class="bg-circle c1"></div>
+  <div class="bg-circle c2"></div>
+  <div class="bg-circle c3"></div>
+  <div class="bg-circle c4"></div>
+</div>
+
+<!-- WhatsApp flotante en TODAS las páginas -->
+  <a href="https://wa.me/5549375429?text=👋%20Hola%20BarberCaps!" class="whatsapp-float" target="_blank">
+  <i class="fab fa-comments"></i> <span>Chat</span>
+</a>
+  <!-- Header principal con logo, título, botones y categorías -->
+        <nav class="hero-navbar">
+
+    <div class="nav-logo">
+      <a href="inicio.html">
+        <img src="LOGO.jpeg" alt="Logo">
+      </a>
+        <div class="logo-texto">
+
+
+        <h2>
+            LEO <span>STORE</span>
+        </h2>
+
+        <h4>
+            BARBERÍA & TIENDA URBANA
+        </h4>
+
+        <p>
+            Estilo y Accesorios a tu Alcance
+        </p>
+
+    </div>
+
+</div>
+
+    <div class="nav-links">
+
+        <a href="login.html">
+            Admin
+        </a> 
+
+        <a href="cita.html">
+            Citas
+        </a>
+
+        <a href="gorras.php">
+            Gorras
+        </a>
+
+        <a href="mochilas.php">
+            Mochilas
+        </a>
+
+        <a href="perfumes.php">
+            Perfumes
+        </a>
+
+    </div>
+
+</nav>
+  </header>
+  <main class="contenedor-principal">
+<!-- Ropa y accesorios - CARRUSEL CORREGIDO -->
+    <section class="ropa-accesorios">
+      <div class="header-seccion">
+        <h2>Nuestra Ropa y Accesorios</h2>
+       </div>
+      
+      <div class="contenedor-secciones">
+        <!-- GORRAS -->
+        <div class="seccion-producto gorras">
+          <h3 class="titulo-seccion">🧢 NUEVAS GORRAS</h3>
+          <div class="carousel-container">
+            <button class="carousel-btn prev-gorras" aria-label="Anterior">❮</button>
+            <div class="carousel-track gorras-carousel">
+              <div class="producto-carousel activo" data-index="0">
+                <img src="GORRAS/Sprayground ajustable.jpeg" alt="Gorra Sprayground" data-nombre="GORRA SPRAYGROUND" data-precio="$350" />
+              </div>
+              <div class="producto-carousel" data-index="1">
+                <img src="GORRAS/New era.jpeg" alt="New Era" data-nombre="NEW ERA" data-precio="$580" />
+              </div>
+              <div class="producto-carousel" data-index="2">
+                <img src="GORRAS/Jordan M-L ajustable.jpeg" alt="Jordan M-L" data-nombre="JORDAN M-L" data-precio="$800" />
+              </div>
+              <div class="producto-carousel" data-index="3">
+                <img src="GORRAS/Jordan ML ajustable.jpeg" alt="Jordan ML" data-nombre="JORDAN ML" data-precio="$650" />
+              </div>
+            </div>
+            <button class="carousel-btn next-gorras" aria-label="Siguiente">❯</button>
+          </div>
+          <div class="info-producto-global">
+            <span class="nombre-prod-global">JORDAN M-L</span>
+            <span class="precio-prod-global">$800</span>
+          </div>
+          <button class="btn btn-rojo ver-gorras" onclick="window.location.href='gorras.php'">VER TODAS LAS GORRAS</button>
+        </div>
+
+        <!-- MOCHILAS -->
+        <div class="seccion-producto mochilas">
+          <h3 class="titulo-seccion">🎒 MOCHILAS URBANAS</h3>
+          <div class="carousel-container">
+            <button class="carousel-btn prev-mochilas" aria-label="Anterior">❮</button>
+            <div class="carousel-track mochilas-carousel">
+              <div class="producto-carousel activo" data-index="0">
+                <img src="MUCHILAS/Bolsa lateral LACOSTE.jpeg" alt="Bolsa Lacoste" data-nombre="BOLSA LACOSTE" data-precio="$1000" />
+              </div>
+              <div class="producto-carousel" data-index="1">
+                <img src="MUCHILAS/Calvin Klein.jpeg" alt="Calvin Klein" data-nombre="CALVIN KLEIN" data-precio="$800" />
+              </div>
+              <div class="producto-carousel" data-index="2">
+                <img src="MUCHILAS/Muchila_Nike.jpeg" alt="Mochila Nike" data-nombre="MOCHILA NIKE" data-precio="$500" />
+              </div>
+              <div class="producto-carousel" data-index="3">
+                <img src="MUCHILAS/Mariconera Lacoste Original.jpeg" alt="Mariconera Lacoste" data-nombre="MARICONERA LACOSTE" data-precio="$850" />
+              </div>
+            </div>
+            <button class="carousel-btn next-mochilas" aria-label="Siguiente">❯</button>
+          </div>
+          <div class="info-producto-global">
+            <span class="nombre-prod-global">BOLSA LACOSTE</span>
+            <span class="precio-prod-global">$1000</span>
+          </div>
+          <button class="btn btn-rojo ver-mochilas" onclick="window.location.href='mochilas.php'">VER TODAS LAS MOCHILAS</button>
+        </div>
+      </div>
+    </section>
+<!-- =====================================
+CONTACTANOS
+===================================== -->
+
+<div class="caja contacto-box">
+
+    <h2 class="titulo-contacto">
+
+        CONTÁCTANOS
+
+    </h2>
+
+    <p class="texto-contacto">
+
+        ¿Tienes dudas, sugerencias, opiniones o algún problema con tu pedido?
+
+    </p>
+
+    <p class="texto-contacto-secundario">
+
+        En este apartado puedes enviarnos:
+        quejas, recomendaciones, opiniones sobre productos,
+        reportar inconvenientes o solicitar ayuda personalizada.
+
+    </p>
+
+    <div class="campo-contacto">
+
+        <label>
+            Método de contacto
+        </label>
+
+        <select id="metodoMensaje">
+
+            <option value="gmail">
+                Gmail
+            </option>
+
+            <option value="whatsapp">
+                WhatsApp
+            </option>
+
+        </select>
+
+    </div>
+
+    <div class="campo-contacto">
+
+        <label>
+            Escribe tu mensaje
+        </label>
+
+        <textarea
+            id="mensajeDirecto"
+            placeholder="Escribe aquí tus dudas, opiniones, sugerencias o problemas con tu pedido..."></textarea>
+
+    </div>
+
+    <button
+        type="button"
+        class="btn-contacto"
+        id="btnEnviarMensaje">
+
+        <i class="fas fa-paper-plane"></i>
+
+        ENVIAR MENSAJE
+
+    </button>
+
+</div>
+
+<div class="info-contacto">
+
+    <div class="iconos-contacto">
+
+        <a href="https://wa.me/5549375429"
+        target="_blank"
+        rel="noopener"
+        aria-label="WhatsApp"
+        class="icono whatsapp">
+
+        </a>
+
+        <a href="tel:+525549375429"
+        aria-label="Teléfono"
+        class="icono telefono">
+
+        </a>
+
+        <span class="icono direccion">
+
+        </span>
+
+    </div>
+
+   <address>
+
+📍 Calle Huachinango esquina calle Mantarraya Local 278<br>
+
+Del Mar Norte<br>
+
+13270 Tláhuac, CDMX<br>
+
+México
+
+</address>
+
+</div>
+
+</main>
+
+<script src="js/carrusel.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/buscador.js"></script>
+<script src="js/citas.js"></script>
+<script src="js/particulas.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/app.js"></script>
+
+
+<script src="finalizar-compra.js"></script>
+<script>
+
+// =====================================
+// CONTACTO DIRECTO
+// =====================================
+
+document.addEventListener(
+    'DOMContentLoaded',
+    function(){
+
+        const btn =
+        document.getElementById(
+            'btnEnviarMensaje'
+        );
+
+        if(!btn) return;
+
+        btn.addEventListener(
+            'click',
+            function(){
+
+                const metodo =
+                document.getElementById(
+                    'metodoMensaje'
+                ).value;
+
+                const mensaje =
+                document.getElementById(
+                    'mensajeDirecto'
+                ).value;
+
+                // =====================
+                // VALIDAR
+                // =====================
+
+                if(
+                    mensaje.trim() === ''
+                ){
+
+                    alert(
+                        'Escribe un mensaje'
+                    );
+
+                    return;
+
+                }
+
+                // =====================
+                // GMAIL
+                // =====================
+
+                if(
+                    metodo === 'gmail'
+                ){
+
+                    const correo =
+                    'leostorebarbercaps@gmail.com';
+
+                    const asunto =
+                    'Mensaje BarberCaps';
+
+                    const gmailURL =
+
+`https://mail.google.com/mail/?view=cm&fs=1&to=${correo}&su=${encodeURIComponent(asunto)}&body=${encodeURIComponent(mensaje)}`;
+
+                    window.open(
+                        gmailURL,
+                        '_blank'
+                    );
+
+                }
+
+                // =====================
+                // WHATSAPP
+                // =====================
+
+                else{
+
+                    const telefono =
+                    '5549375429';
+
+                    const whatsappURL =
+
+`https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+
+                    window.open(
+                        whatsappURL,
+                        '_blank'
+                    );
+
+                }
+
+            }
+        );
+
+    }
+);
+
+</script>
+
+</body>
+
+</html>

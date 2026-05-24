@@ -1,0 +1,101 @@
+
+/* =====================================
+CARRITO MEJORADO
+===================================== */
+
+.carrito-compras{
+
+    width:100%;
+
+    max-width:700px;
+
+    max-height:600px;
+
+    overflow-y:auto;
+
+}
+
+.item-compra{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    background:#111 !important;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    padding:20px !important;
+
+    border-radius:18px;
+
+    margin-bottom:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.item-compra h4{
+
+    color:white;
+
+    font-size:1.1rem;
+
+    width:180px;
+
+    line-height:1.3;
+
+}
+
+.item-compra p{
+
+    color:white;
+
+    font-weight:700;
+
+    margin:0;
+
+}
+
+.item-compra button{
+
+    background:linear-gradient(
+    90deg,
+    #007bff,
+    #00c6ff);
+
+    border:none;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:14px;
+
+    font-weight:900;
+
+    cursor:pointer;
+
+}
+
+@media(max-width:768px){
+
+    .item-compra{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .item-compra h4{
+
+        width:100%;
+
+    }
+
+}

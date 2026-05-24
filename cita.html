@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1" />
+
+<title>
+LeoStore - Barbería & Tienda Urbana
+</title>
+
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/inicio.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/menu.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+</head>
+
+<body>
+
+<!-- FONDO -->
+
+<div class="bg-animation">
+
+<div class="bg-circle c1"></div>
+<div class="bg-circle c2"></div>
+<div class="bg-circle c3"></div>
+<div class="bg-circle c4"></div>
+
+</div>
+
+<!-- WHATSAPP -->
+
+<a
+href="https://wa.me/5549375429?text=👋%20Hola%20BarberCaps!"
+class="whatsapp-float"
+target="_blank">
+
+<i class="fab fa-comments"></i>
+
+<span>Chat</span>
+
+</a>
+
+<!-- NAVBAR -->
+
+<nav class="hero-navbar">
+
+<div class="nav-logo">
+
+<a href="inicio.html">
+
+<img src="LOGO.jpeg" alt="Logo">
+
+</a>
+
+<div class="logo-texto">
+
+<h2>
+
+LEO <span>STORE</span>
+
+</h2>
+
+<h4>
+
+BARBERÍA & TIENDA URBANA
+
+</h4>
+
+<a href="index.html"
+class="volver-inicio">
+
+← Volver al Inicio
+
+</a>
+
+</div>
+
+</div>
+
+<div class="nav-links">
+
+<a href="index.html">
+            Menu
+        </a>
+
+
+<a href="gorras.php">
+Gorras
+</a>
+
+<a href="mochilas.php">
+Mochilas
+</a>
+
+<a href="perfumes.php">
+Perfumes
+</a>
+
+</div>
+
+</nav>
+
+<!-- CONTENIDO -->
+
+<main class="contenedor-principal">
+
+<!-- FORMULARIO -->
+
+<section class="agendar-cita">
+
+<h2>
+Agendar Cita
+</h2>
+
+<h3>
+Agenda tu Corte de Cabello
+</h3>
+
+<form
+
+id="form-cita"
+
+action="guardar_cita.php"
+
+method="POST">
+
+<input
+
+type="text"
+
+id="nombre"
+
+name="nombre"
+
+placeholder="Nombre Completo"
+
+required
+
+maxlength="25"
+
+pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+">
+
+<input
+
+type="date"
+
+name="fecha"
+
+id="fecha"
+
+min=""
+
+required />
+
+<select
+
+name="hora"
+
+id="hora"
+
+required>
+
+<option value=""
+disabled
+selected>
+
+Hora
+
+</option>
+
+</select>
+
+<select
+
+name="servicio"
+
+id="servicio"
+
+required>
+
+<option value="corte">
+
+Corte de Cabello
+
+</option>
+
+<option value="barba">
+
+Barba
+
+</option>
+
+<option value="ceja">
+
+Ceja
+
+</option>
+
+<option value="paquete-completo">
+
+Paquete Completo
+(Corte, Barba y Ceja)
+
+</option>
+
+</select>
+
+<button
+type="submit"
+class="btn btn-azul">
+
+RESERVAR CITA
+
+</button>
+
+</form>
+
+<address>
+
+📍 Calle Huachinango esquina calle Mantarraya Local 278<br>
+
+Del Mar Norte<br>
+
+13270 Tláhuac, CDMX<br>
+
+México
+
+</address>
+
+</section>
+
+</main>
+<script src="js/citas.js"></script>
+<script src="js/particulas.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
